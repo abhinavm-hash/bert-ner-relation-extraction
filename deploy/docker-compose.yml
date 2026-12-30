@@ -1,0 +1,9 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: nerre-api:1.0
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

@@ -1,0 +1,82 @@
+{
+  "model": "bert-base-cased",
+  "device": "cuda",
+  "augment": false,
+  "ner": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.2986,
+        "dev_f1": 0.8322
+      },
+      {
+        "epoch": 2,
+        "loss": 0.0561,
+        "dev_f1": 0.852
+      },
+      {
+        "epoch": 3,
+        "loss": 0.0246,
+        "dev_f1": 0.857
+      },
+      {
+        "epoch": 4,
+        "loss": 0.0121,
+        "dev_f1": 0.8554
+      }
+    ],
+    "test": {
+      "Chemical": {
+        "precision": 0.8897,
+        "recall": 0.9005,
+        "f1": 0.8951
+      },
+      "Disease": {
+        "precision": 0.7691,
+        "recall": 0.8047,
+        "f1": 0.7865
+      },
+      "Overall": {
+        "precision": 0.8343,
+        "recall": 0.8573,
+        "f1": 0.8456
+      }
+    }
+  },
+  "relation": {
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.4668,
+        "dev_f1": 0.4978
+      },
+      {
+        "epoch": 2,
+        "loss": 0.3927,
+        "dev_f1": 0.5101
+      },
+      {
+        "epoch": 3,
+        "loss": 0.3364,
+        "dev_f1": 0.5465
+      },
+      {
+        "epoch": 4,
+        "loss": 0.2761,
+        "dev_f1": 0.5486
+      }
+    ],
+    "threshold": 0.1,
+    "gold_entities": {
+      "precision": 0.5138,
+      "recall": 0.6445,
+      "f1": 0.5718
+    },
+    "end_to_end": {
+      "precision": 0.4385,
+      "recall": 0.4212,
+      "f1": 0.4297
+    }
+  },
+  "minutes": 29.4
+}
